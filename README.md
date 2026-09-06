@@ -5,13 +5,9 @@
 
 <div align="center">
 
-We are disabled and unemployed. If you wanted to, feel free to donate a dollar or commission us. Relevant links for details are listed in our [Carrd](https://little-ghost.carrd.co/#commissions)
+We are disabled and unemployed. If you wanted to, feel free to donate a dollar or commission us. Relevant links for details are listed in our [VGen](https://vgen.co/paolumu) or [Carrd](https://little-ghost.carrd.co/#commissions)
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H2H531IUM)
-
-**Happy Artfight!**
-
-https://artfight.net/~Little-Ghost
 
 <p> <img src="https://file.garden/ZRW3jvKULjLI59UB/Github%20decor/banner"> </p>
   
