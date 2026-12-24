@@ -42,6 +42,7 @@ _Not a definitive list_ \
 ✦ Hollow Knight \
 ✦ Splatoon \
 ✦ Monster Hunter \
+✦ FFXIV \
 ✦ Project Moon (mainly Limbus Company atm) \
 ✦ Baldur's Gate 3 / D&D in general \
 ✦ Fallen London \
